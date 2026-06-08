@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QuimIA</title>
+
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#159a57">
+
+    <style>
+        html, body {
+            margin: 0;
+            height: 100%;
+        }
+
+        iframe {
+            border: none;
+            width: 100%;
+            height: 100vh;
+        }
+    </style>
+</head>
+
+<body>
+
+<iframe src="https://quimia.streamlit.app"></iframe>
+
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+}
+</script>
+
+</body>
+</html>
